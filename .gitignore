@@ -1,0 +1,15 @@
+# Environment variables 
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated files
+*.xlsx
+scheduler_log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
